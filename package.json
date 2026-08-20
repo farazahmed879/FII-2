@@ -1,0 +1,35 @@
+{
+  "name": "pif",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@highcharts/map-collection": "^2.3.0",
+    "bootstrap": "^5.3.3",
+    "highcharts": "^11.4.8",
+    "highcharts-react-official": "^3.2.1",
+    "next": "14.2.13",
+    "proj4": "^2.12.1",
+    "react": "^18",
+    "react-bootstrap-validation": "^0.1.11",
+    "react-dom": "^18",
+    "sharp": "^0.33.5",
+    "styled-components": "^6.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/proj4": "^2.5.6",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/styled-components": "^5.1.34",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.13",
+    "sass": "^1.79.2",
+    "typescript": "^5"
+  }
+}
